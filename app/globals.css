@@ -1,26 +1,152 @@
 @import "tailwindcss";
 
 :root {
-  --background: #ffffff;
-  --foreground: #171717;
+  --background: #090a09;
+  --foreground: #efe6d4;
+  --noir-980: #090a09;
+  --noir-960: #10120f;
+  --noir-950: #151713;
+  --noir-940: #1a1d18;
+  --noir-930: #20231e;
+  --noir-920: #262922;
+  --sand-100: #efe6d4;
+  --sand-50: #f6efe3;
+  --gold-400: #cfb07a;
+  --gold-300: #d9bf8f;
+  --olive-950: #1e2a1f;
+  --olive-500: #495f3c;
+  --shadow-soft: 0 16px 40px rgba(0, 0, 0, 0.28);
 }
 
 @theme inline {
   --color-background: var(--background);
   --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-noir-980: var(--noir-980);
+  --color-noir-960: var(--noir-960);
+  --color-noir-950: var(--noir-950);
+  --color-noir-940: var(--noir-940);
+  --color-noir-930: var(--noir-930);
+  --color-noir-920: var(--noir-920);
+  --color-sand-100: var(--sand-100);
+  --color-sand-50: var(--sand-50);
+  --color-gold-400: var(--gold-400);
+  --color-gold-300: var(--gold-300);
+  --color-olive-950: var(--olive-950);
+  --color-olive-500: var(--olive-500);
+  --font-sans: var(--font-body);
+  --font-display: var(--font-display);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 6.5rem;
 }
 
 body {
   background: var(--background);
   color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+  font-family: var(--font-body), sans-serif;
+}
+
+.section-shell {
+  margin-inline: auto;
+  max-width: 90rem;
+  padding: 4.5rem 1.25rem;
+}
+
+@media (min-width: 1024px) {
+  .section-shell {
+    padding: 6rem 2rem;
+  }
+}
+
+.hero-overlay {
+  background: radial-gradient(circle at 65% 28%, rgba(217, 191, 143, 0.16), transparent 50%),
+    linear-gradient(to top, rgba(9, 10, 9, 0.86), rgba(9, 10, 9, 0.4) 50%, rgba(9, 10, 9, 0.74));
+}
+
+.btn-primary,
+.btn-secondary {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: 9999px;
+  padding: 0.85rem 1.45rem;
+  font-size: 0.72rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  transition: all 0.3s ease;
+}
+
+.btn-primary {
+  border: 1px solid rgba(217, 191, 143, 0.56);
+  background: linear-gradient(130deg, rgba(207, 176, 122, 0.16), rgba(217, 191, 143, 0.34));
+  color: #fff3dd;
+}
+
+.btn-primary:hover {
+  transform: translateY(-1px);
+  border-color: rgba(217, 191, 143, 0.9);
+  background: linear-gradient(130deg, rgba(207, 176, 122, 0.24), rgba(217, 191, 143, 0.44));
+}
+
+.btn-secondary {
+  border: 1px solid rgba(239, 230, 212, 0.3);
+  background: rgba(9, 10, 9, 0.45);
+  color: rgba(239, 230, 212, 0.92);
+}
+
+.btn-secondary:hover {
+  border-color: rgba(239, 230, 212, 0.56);
+  background: rgba(33, 37, 31, 0.8);
+}
+
+.reveal {
+  opacity: 0;
+  transform: translateY(26px);
+  transition: opacity 0.72s ease, transform 0.72s ease;
+}
+
+.reveal.is-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.card-lift {
+  transition: transform 0.38s ease, border-color 0.38s ease;
+}
+
+.card-lift:hover {
+  transform: translateY(-6px);
+  border-color: rgba(217, 191, 143, 0.38);
+}
+
+.image-zoom {
+  transition: transform 0.6s ease;
+}
+
+.group:hover .image-zoom,
+.card-lift:hover .image-zoom {
+  transform: scale(1.06);
+}
+
+.field-input {
+  width: 100%;
+  border-radius: 0.8rem;
+  border: 1px solid rgba(239, 230, 212, 0.2);
+  background: rgba(9, 10, 9, 0.5);
+  padding: 0.75rem 0.9rem;
+  font-size: 0.92rem;
+  color: rgba(239, 230, 212, 0.94);
+  outline: none;
+}
+
+.field-input:focus {
+  border-color: rgba(217, 191, 143, 0.72);
+  box-shadow: 0 0 0 2px rgba(217, 191, 143, 0.14);
+}
+
+.shadow-soft {
+  box-shadow: var(--shadow-soft);
 }
