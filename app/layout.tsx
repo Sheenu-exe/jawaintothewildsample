@@ -15,9 +15,9 @@ const body = Manrope({
 });
 
 export const metadata: Metadata = {
-  title: "Jawai Into The Wild | Luxury Wildlife Stay in Jawai",
+  title: "Center Point | Luxury Wildlife Stay at Center Point",
   description:
-    "Experience leopard safaris, luxury tents, and curated wilderness escapes in Jawai, Rajasthan.",
+    "Experience leopard safaris, luxury tents, and curated wilderness escapes at Center Point, Rajasthan.",
 };
 
 export default function RootLayout({

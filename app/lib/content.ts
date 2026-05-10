@@ -43,7 +43,7 @@ export const testimonials = [
 export const experiences = [
   {
     title: "Leopard Safari",
-    copy: "Early-morning and dusk drives through Jawai's granite terrain where leopards rule the ridgelines.",
+    copy: "Early-morning and dusk drives through Center Point's granite terrain where leopards rule the ridgelines.",
     image:
       "https://images.unsplash.com/photo-1526336024174-e58f5cdd8e13?auto=format&fit=crop&w=1400&q=80",
   },
@@ -96,21 +96,21 @@ export const storytellingGallery = [
 
 export const instagramPosts = [
   {
-    handle: "@jawaiintothewild",
+    handle: "@centerpointluxury",
     caption: "Granite dawns and leopard tracks.",
     href: "https://www.instagram.com/",
     image:
       "https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1000&q=80",
   },
   {
-    handle: "@jawaiintothewild",
+    handle: "@centerpointluxury",
     caption: "Sundowners above the wild plains.",
     href: "https://www.instagram.com/",
     image:
       "https://images.unsplash.com/photo-1464037866556-6812c9d1c72e?auto=format&fit=crop&w=1000&q=80",
   },
   {
-    handle: "@jawaiintothewild",
+    handle: "@centerpointluxury",
     caption: "Quiet mornings in canvas luxury.",
     href: "https://www.instagram.com/",
     image:
